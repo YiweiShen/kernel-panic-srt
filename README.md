@@ -1,6 +1,8 @@
+
+
 # kernel-panic-srt
 
-Subtitles for Kernel Panic podcast. 播客《内核恐慌》的字幕。
+Subtitles (SRT) for Kernel Panic podcast. 播客《内核恐慌》的字幕。
 
 ## Why
 
